@@ -80,7 +80,17 @@
 }
 
 #tabbrowser-tabs[orient="horizontal"] .tabbrowser-tab[pinned] {
+  width: 42px !important;
   min-width: 42px !important;
+  max-width: 42px !important;
+}
+
+#tabbrowser-tabs[orient="horizontal"] .tabbrowser-tab[pinned] .tab-label-container {
+  display: none !important;
+}
+
+#tabbrowser-tabs[orient="horizontal"] .tabbrowser-tab[pinned] .tab-content {
+  justify-content: center !important;
 }
 
 #tabbrowser-tabs[orient="horizontal"]
