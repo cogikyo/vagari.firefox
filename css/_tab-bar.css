@@ -68,6 +68,8 @@
 
 #tabbrowser-tabs[orient="horizontal"] {
   --tab-min-height: 28px !important;
+  --tab-margin-block: 0px !important;
+  /* Firefox 153/ESR name for the same margin. */
   --tab-block-margin: 0px !important;
   padding-inline: 4px !important;
 }
@@ -170,17 +172,19 @@ tab-group {
   );
   --vagari-tab-group-bg-hover: color-mix(
     in srgb,
-    var(--vagari-tab-group-invert) 8%,
+    var(--vagari-tab-group-accent) 8%,
     var(--bg)
   );
   --vagari-tab-group-label-expanded-hover-bg: var(--tab-group-color-invert);
   --vagari-tab-group-label-hover-bg: var(--vagari-tab-group-deep);
-  --vagari-tab-group-label-collapsed-bg: var(--tab-group-color);
+  --vagari-tab-group-label-collapsed-bg: var(
+    --tab-group-background-color-hover
+  );
   --vagari-tab-group-label-collapsed-height: calc(
     var(--tab-group-label-height) - 4px
   );
-  --vagari-tab-group-label-expanded-bg: var(--tab-group-color);
-  --vagari-tab-group-label-expanded-border: var(--tab-group-color);
+  --vagari-tab-group-label-expanded-bg: var(--tab-group-color-invert);
+  --vagari-tab-group-label-expanded-border: var(--tab-group-color-invert);
   --vagari-tab-group-label-expanded-padding-inline: calc(
     var(--tab-group-label-padding) + 2px
   );
@@ -293,58 +297,9 @@ tab-group:not([collapsed])
   padding-block: 1px !important;
 }
 
-tab-group[style*="--tab-group-color-blue"] {
-  --vagari-tab-group-label-collapsed-bg: var(--blu-2);
-  --vagari-tab-group-label-expanded-bg: var(--blu-4);
-  --vagari-tab-group-label-expanded-border: var(--blu-4);
-}
-
-tab-group[style*="--tab-group-color-purple"] {
-  --vagari-tab-group-label-collapsed-bg: var(--prp-2);
-  --vagari-tab-group-label-expanded-bg: var(--prp-4);
-  --vagari-tab-group-label-expanded-border: var(--prp-4);
-}
-
-tab-group[style*="--tab-group-color-cyan"] {
-  --vagari-tab-group-label-collapsed-bg: var(--cyn-2);
-  --vagari-tab-group-label-expanded-bg: var(--cyn-4);
-  --vagari-tab-group-label-expanded-border: var(--cyn-4);
-}
-
-tab-group[style*="--tab-group-color-orange"] {
-  --vagari-tab-group-label-collapsed-bg: var(--orn-2);
-  --vagari-tab-group-label-expanded-bg: var(--orn-4);
-  --vagari-tab-group-label-expanded-border: var(--orn-4);
-}
-
-tab-group[style*="--tab-group-color-yellow"] {
-  --vagari-tab-group-label-collapsed-bg: var(--sun-2);
-  --vagari-tab-group-label-expanded-bg: var(--sun-4);
-  --vagari-tab-group-label-expanded-border: var(--sun-4);
-}
-
-tab-group[style*="--tab-group-color-pink"] {
-  --vagari-tab-group-label-collapsed-bg: var(--pnk-2);
-  --vagari-tab-group-label-expanded-bg: var(--pnk-4);
-  --vagari-tab-group-label-expanded-border: var(--pnk-4);
-}
-
-tab-group[style*="--tab-group-color-green"] {
-  --vagari-tab-group-label-collapsed-bg: var(--grn-2);
-  --vagari-tab-group-label-expanded-bg: var(--grn-4);
-  --vagari-tab-group-label-expanded-border: var(--grn-4);
-}
-
-tab-group[style*="--tab-group-color-red"] {
-  --vagari-tab-group-label-collapsed-bg: var(--rby-2);
-  --vagari-tab-group-label-expanded-bg: var(--rby-4);
-  --vagari-tab-group-label-expanded-border: var(--rby-4);
-}
-
-tab-group[style*="--tab-group-color-gray"] {
-  --vagari-tab-group-label-collapsed-bg: var(--gry-2);
-  --vagari-tab-group-label-expanded-bg: var(--gry-4);
-  --vagari-tab-group-label-expanded-border: var(--gry-4);
+/* Gray is the only label hover that lightens instead of deepening. */
+tab-group[style*="var(--tab-group-gray)"],
+tab-group[style*="var(--tab-group-color-gray)"] {
   --vagari-tab-group-label-hover-bg: var(--gry-5);
 }
 
