@@ -1,3 +1,5 @@
+
+
 <!-- ☄️  Heading {{{ -->
 <h1 align="center">
    ☄️ vagari.firefox 🦊
@@ -139,7 +141,7 @@ ln -sfn path/to/vagari.firefox/css/* $dir
       </ul>
       <li>Additional custom files are denoted with a preceding udnerscore
       (e.g., _tab-bar.css). This is for organizational reasons; they are simply
-      imported into userChrome.css. Feel free to edit, create, ignore, or reorganize
+      imported into userChrome.css or userContent.css. Feel free to edit, create, ignore, or reorganize
       these to your liking. Pull requests are welcome.</li>
   </ul>
 </ol>
@@ -162,7 +164,7 @@ https://user-images.githubusercontent.com/59071534/231580855-9419fc55-9913-4319-
     &nbsp;
     <!-- <a href="https://cullyn.eth/"> -->
     <!--     <img -->
-    <!--         src="https://img.shields.io/github/sponsors/nosvagor?color=dc60bf&logo=githubsponsors&labelColor=24283b&logoColor=dc60bf&style=for-the-badge" -->
+    <!--         src="https://img.shields.io/github/sponsors/nosvagor?color=dc06bf&logo=githubsponsors&labelColor=24283b&logoColor=dc06bf&style=for-the-badge" -->
     <!--         title="github sponsors not set up, pref ETH to cullyn.eth for now" -->
     <!--     > -->
     <!-- </a> -->
