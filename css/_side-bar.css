@@ -65,11 +65,21 @@
   color: var(--orn-4) !important;
 }
 
+/* text — folders bold, bookmarks regular */
+.sidebar-placesTreechildren::-moz-tree-cell-text {
+  /* Static Satoshi avoids Firefox 161's XUL variable-font weight bug. */
+  font-family: "Satoshi" !important;
+  font-weight: 400 !important;
+}
+
+.sidebar-placesTreechildren::-moz-tree-cell-text(container) {
+  font-weight: 700 !important;
+}
+
 /* text — hover and selected */
 .sidebar-placesTreechildren::-moz-tree-cell-text(hover),
 .sidebar-placesTreechildren::-moz-tree-cell-text(selected) {
   color: var(--orn-4) !important;
-  font-weight: 600 !important;
   border: none !important;
 }
 
