@@ -264,7 +264,10 @@ tab-group:not([collapsed]) > .tab-group-label-container .tab-group-label {
   background-color: var(--vagari-tab-group-label-expanded-bg) !important;
   border-radius: 3px !important;
   color: var(--drk-3) !important;
-  padding-block: 1px !important;
+  height: calc(var(--tab-min-height) - 2px) !important;
+  min-height: 0 !important;
+  line-height: calc(var(--tab-min-height) - 2px) !important;
+  padding-block: 0 !important;
   padding-inline: var(
     --vagari-tab-group-label-expanded-padding-inline
   ) !important;
@@ -294,7 +297,6 @@ tab-group:not([collapsed])
   .tab-group-label {
   background-color: var(--vagari-tab-group-label-expanded-hover-bg) !important;
   outline-color: var(--vagari-tab-group-label-expanded-hover-bg) !important;
-  padding-block: 1px !important;
 }
 
 /* Gray is the only label hover that lightens instead of deepening. */
